@@ -1,4 +1,4 @@
-| First Header  | Second Header |
+| Progress  | Activity | Time/Date |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Done  | S-Project brief | Week 2 |
+| Done  | Analysis of existing similar project | Week 2 |
