@@ -3,7 +3,7 @@
 The following tables and Gantt Chart are deliverable plans for our Mobile Apps project.
 Generally, there are four stages for the whole project. And each stage contains several tasks to be accomplished. From now on, we are going to reach specific task till the end of project.
 
-### Part One - Explore/explain and describe the issues around your idea
+### Part One - Explore/explain and describe the issues around our idea
 
 | Progress  | Activity | Week |
 | --------- | -------- | --------- |
