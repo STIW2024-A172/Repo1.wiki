@@ -5,8 +5,7 @@ Generally, there are four stages for the whole project. And each stage contains 
 
 ### Part one
 Explore/explain and describe the issues around your idea
-
-| Progress  | Activity | Time/Date |
+| Progress  | Activity | Week |
 | --------- | -------- | --------- |
 | Done  | S-Project brief | Week 2 |
 | Done  | Analysis of existing similar project | Week 2 |
