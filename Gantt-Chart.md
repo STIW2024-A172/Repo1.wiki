@@ -13,6 +13,8 @@ Explore/explain and describe the issues around your idea
 | Done | Install Ionic and Cordova | Week 3 |
 | Done | Explore Ionic and Cordova | Week 3 | 
 
+
+
 ### Part Two
 Explains motivation and requirements
 
