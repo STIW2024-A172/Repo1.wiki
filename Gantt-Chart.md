@@ -16,7 +16,7 @@ Generally, there are four stages for the whole project. And each stage contains 
 
 | Progress  | Activity | Week |
 | --------- | -------- | --------- |
-| Done | Project requirement | Week 4 |
+| Done | Project requirement gathering | Week 4 |
 | Done | Proposal presentation | Week 5 |
 | Done | Visit Safetyware Company | Week 6 |
 | Done | Answer Belbin Test | Week 6 | 
