@@ -8,7 +8,7 @@ Generally, there are four stages for the whole project. And each stage contains 
 | Progress  | Activity | Week |
 | --------- | -------- | --------- |
 | Done | S-Project brief | Week 2 |
-| Done | Analysis of existing similar project | Week 2 |
+| Done | Proposal | Week 2 |
 | Done | Install Ionic and Cordova | Week 3 |
 | Done | Explore Ionic and Cordova | Week 3 | 
 
@@ -16,6 +16,7 @@ Generally, there are four stages for the whole project. And each stage contains 
 
 | Progress  | Activity | Week |
 | --------- | -------- | --------- |
-| Done | Project requirement | Week 4 - 5 |
+| Done | Project requirement | Week 4 |
+| Done | Proposal presentation | Week 5 |
 | Done | Visit Safetyware Company | Week 6 |
 | Done | Answer Belbin Test | Week 6 | 
