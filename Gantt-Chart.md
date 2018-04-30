@@ -20,3 +20,19 @@ Generally, there are four stages for the whole project. And each stage contains 
 | Done | Proposal presentation | Week 5 |
 | Done | Visit Safetyware Company | Week 6 |
 | Done | Answer Belbin Test | Week 6 | 
+
+### Part Three - Design documents and plans
+
+| Progress  | Activity | Week |
+| --------- | -------- | --------- |
+| Done | Explore Fire-based | Week 7 |
+| In Progress | Development Process | Week 8 - 11 |
+| In Progress | Report | Week 11 |
+
+### Part Four - Presentation
+
+| Progress  | Activity | Week |
+| --------- | -------- | --------- |
+| In Progress | Project Presentation | Week 13 |
+
+ 
