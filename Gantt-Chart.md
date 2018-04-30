@@ -8,5 +8,7 @@ Explore/explain and describe the issues around your idea
 
 | Progress  | Activity | Week |
 | --------- | -------- | --------- |
-| Done  | S-Project brief | Week 2 |
-| Done  | Analysis of existing similar project | Week 2 |
+| Done | S-Project brief | Week 2 |
+| Done | Analysis of existing similar project | Week 2 |
+| Done | Install Ionic and Cordova | Week 3 |
+| Done | Explore Ionic and Cordova | Week 3 | 
