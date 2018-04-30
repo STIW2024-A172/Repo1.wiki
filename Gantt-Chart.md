@@ -1,4 +1,4 @@
-# Application Development Plans and Gantt Chart
+### Application Development Plans and Gantt Chart
 
 
 | Progress  | Activity | Time/Date |
