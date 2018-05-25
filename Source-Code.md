@@ -1,4 +1,4 @@
-### 1. app.component.ts
+### 1. (app.component.ts)
 
 import { Component } from '@angular/core';
 import { Platform } from 'ionic-angular';
@@ -22,7 +22,7 @@ export class MyApp {
   }
 }
 
-### 2. app.module.ts
+### 2. (app.module.ts)
 
 import { BrowserModule } from '@angular/platform-browser';
 import { ErrorHandler, NgModule } from '@angular/core';
@@ -58,7 +58,7 @@ import { ItemsService } from "../services/items.service";
 })
 export class AppModule {}
 
-### 3. home.html
+### 3. (home.html)
 <ion-header>
   <ion-navbar>
     <ion-buttons end>
