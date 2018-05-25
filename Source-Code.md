@@ -1,7 +1,7 @@
 ### app.component.ts
 
-import { Component } from '@angular/core';
-import { Platform } from 'ionic-angular';
+import { Component } from '@angular/core'; \n
+import { Platform } from 'ionic-angular'; \n
 import { StatusBar } from '@ionic-native/status-bar';
 import { SplashScreen } from '@ionic-native/splash-screen';
 
