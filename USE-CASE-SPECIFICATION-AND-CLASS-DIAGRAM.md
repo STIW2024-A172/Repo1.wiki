@@ -85,7 +85,7 @@ This use case is enable the admin to update the item/products from the list that
 <br />
 <br />
 <br />
-3	USE CASE: DELETE PRODUCT/ITEM 
+3	USE CASE: DELETE PRODUCT/ITEM(EHS_03) 
 
 (<img src="http://yuml.me/diagram/usecase/[ADMIN]-(DELETE PRODUCT)" >)<br />
 
@@ -127,46 +127,31 @@ This use case is enable admin to delete product/item from items list in the syst
 <br />
 <br />
 <br />
-4	USE CASE: MANAGE ITEM (EHS_04)
+4	USE CASE: VIEW PRODUCT/ITEM  (EHS_04)
 
- (<img src="http://yuml.me/diagram/usecase/[admin]-(manage item info)" >)<br />
+ (<img src="http://yuml.me/diagram/usecase/[USER]-(VIEW PRODUCT)" >)<br />
 
 
 
 4.1	 BRIEF DESCRIPTION<br />
-This use case is enable admin to manage item in the system.<br />
+This use case is enable user to view product/item that consists of all safety items in the system.<br />
 <br />
 
 4.2	 CHARACTERISTIC OF ACTIVATION<br />
- Event Driven (on admin’s demand).<br />
+ Event Driven (on user’s demand).<br />
 <br />
 4.3	 FLOW OF EVENTS<br />
 4.3.1	Basic Flow (EHS_04_01)<br />
-•	Admin shall click ‘manage item info button’ at Main Menu Screen.<br />
-•	The system shall display the Manage Item Screen.<br />
-•	Admin shall add new item entry’s descriptions such as item’s code, name, price, functions, picture and quantity into item list of the system. 
-(A-1: Delete Item) (A-2: Update Item) (A-3: Search Item)<br /> 
-•	The system shall add and save new item entry and its descriptions into the system. (E-1: Incomplete Info)<br />
-•	Admin shall click ’home button’ in order to go back to Main Menu Screen.<br />
-•	The system shall display back to Main Menu Screen.<br />
-4.3.2	Alternative Flow<br />		
-	  A-1: Delete Item. (EHS_04_02)<br />
-•	Admin can click ‘delete button’ in order to delete item from item list.<br />
-•	The system shall delete that item from item list. <br />
-	
-<br />
-<br />
+• user shall click at ‘view products button’ on Main Menu Screen.<br />
+• The system shall display all the safety equipments.<br />
+• user shall click on any items in order to views its full descriptions such as name.<br /> 
+• The system shall display all descriptions for selected safety equipment.<br /> 
+• User shall click at ‘home button’ in order to go back to home Screen.<br />
+• The system shall refresh back to home Screen.<br />
 
-	A-2: Update Item. (EHS_04_03)<br />
-•	Admin can click ‘update button’ in order to update item’s descriptions such as name, price, functions, picture and its quantity.<br />
-•	The system shall save item’s updates information into item list of the system.<br /> 
-<br />
-<br />	
-	  A-3: Search Item. (EHS_04_04)<br />
-•	User can insert item’s id then click ‘search button’ to search and retrieves item’s information from item list.<br />
-•	The system shall search for the item from item list of system based on item’s id that inserted by customer. (E-2: Item is Not Found)<br />
-•	The system shall display that item’s full descriptions for user view.<br />
-<br />
+4.3.2	Alternative Flow<br />
+No Alternative Flow.		
+		
 <br />
 4.3.3	Exceptional Flow<br />
 E-1: Incomplete Info. (EHS_04_05)<br />
