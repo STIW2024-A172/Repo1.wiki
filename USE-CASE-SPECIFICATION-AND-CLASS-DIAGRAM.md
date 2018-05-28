@@ -3,22 +3,23 @@
 (<img src="http://yuml.me/diagram/usecase/[ADMIN]-(ADD PRODUCT)" >)<br />
 
 1.1	 BRIEF DESCRIPTION<br />
-This use case is enable user to view products that consists of all safety items in the system.<br />
+This use case is enable admin to add products that consists of all safety items in the system.<br />
 
 1.2	 PRE-CONDITIONS<br />
-	user must visit the system.<br />
+	admin must register at the system.<br />
 <br />	
 1.3	 CHARACTERISTIC OF ACTIVATION<br />
- Event Driven (on user's demand).<br />
+ Event Driven (on admin's demand).<br />
 <br />
 1.4	 FLOW OF EVENTS<br />
 1.4.1	Basic Flow (EHS_02_01)<br />
-•	user shall click at ‘view products button’ on Main Menu Screen.<br />
-•	The system shall display all the safety equipments.<br />
-•	user shall click on any items in order to views its full descriptions such as  name, price, functions and  picture <br />
-•	The system shall display all descriptions for selected safety equipment. <br />
-•       User shall click at ‘home button’ in order to go back to home Screen.<br />
-•       The system shall refresh back to home Screen<br />
+• Admin shall click at ‘Add item button’ on Main Menu Screen.<br />
+• The system shall display the second page which is add item list.<br />
+• Admin shall click on items name with details then click add item.<br /> 
+• The item will be added to the list by the system.<br /> 
+• User shall click at ‘home button’ in order to go back to home Screen.<br />
+• The system shall refresh back to home Screen.<br />
+
  
 1.4.2	Alternative Flow<br />		
 	  No Alternative Flow.
