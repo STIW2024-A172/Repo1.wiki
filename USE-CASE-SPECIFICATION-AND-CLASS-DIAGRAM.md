@@ -31,7 +31,7 @@ This use case is enable admin to add products that consists of all safety items 
 	 Not Applicable.
 
 1.6	 RULE(S)<br />
-       	Not Applicable.
+       	Admin can only add the item’s information on the system.<br />
 
 1.7	 CONSTRAINT(S)<br />
 	Not Applicable.	<br />
@@ -77,7 +77,7 @@ This use case is enable the admin to update the item/products from the list that
 	 Not Applicable.
 
 2.6	 RULE(S)<br />
-       	Not Applicable.
+       Admin can only updates the item’s information after adding item in item list of the system.<br />
 
 2.7	 CONSTRAINT(S)<br />
 	Not Applicable.	<br />
