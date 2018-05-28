@@ -1,6 +1,6 @@
-1	USE CASE: VIEW PRODUCTS(EHS_01)
+1	USE CASE: ADD PRODUCTS(EHS_01)
 
-(<img src="http://yuml.me/diagram/usecase/[user]-(view products)" >)<br />
+(<img src="http://yuml.me/diagram/usecase/[ADMIN]-(ADD PRODUCT)" >)<br />
 
 1.1	 BRIEF DESCRIPTION<br />
 This use case is enable user to view products that consists of all safety items in the system.<br />
