@@ -17,7 +17,7 @@ This use case is enable admin to add products that consists of all safety items 
 • The system shall display the second page which is add item list.<br />
 • Admin shall click on items name with details then click add item.<br /> 
 • The item will be added to the list by the system.<br /> 
-• User shall click at ‘home button’ in order to go back to home Screen.<br />
+• Admin shall click at ‘home button’ in order to go back to home Screen.<br />
 • The system shall refresh back to home Screen.<br />
 
  
@@ -40,10 +40,10 @@ This use case is enable admin to add products that consists of all safety items 
 <br />
 <br />
 
-2	USE CASE: VIEW CATALOGUE (EHS_02)
+2	USE CASE:UPDATE PRODUCT/ITEM (EHS_02)
 
 
-(<img src="http://yuml.me/diagram/usecase/[user]-(view catalog)" >)<br />
+(<img src="http://yuml.me/diagram/usecase/[ADMIN]-(UPDATE PRODUCT/ITEM)" >)<br />
 
 
 
