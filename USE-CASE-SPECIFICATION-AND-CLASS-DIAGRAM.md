@@ -43,28 +43,29 @@ This use case is enable admin to add products that consists of all safety items 
 2	USE CASE:UPDATE PRODUCT/ITEM (EHS_02)
 
 
-(<img src="http://yuml.me/diagram/usecase/[ADMIN]-(UPDATE PRODUCT/ITEM)" >)<br />
+(<img src="http://yuml.me/diagram/usecase/[ADMIN]-(UPDATE PRODUCT)" >)<br />
 
 
 
 
 2.1	 BRIEF DESCRIPTION<br />
-This use case is enable user to view catalog that consists of all safety items in the system.<br />
+This use case is enable the admin to update the item/products from the list that consists of all safety items in the system.<br />
 
 2.2	 PRE-CONDITIONS<br />
-	user must visit the system.<br />
+	admin must register at the system.<br />
 <br />	
 4.3	 CHARACTERISTIC OF ACTIVATION<br />
- Event Driven (on user's demand).<br />
+ Event Driven (on admin's demand).<br />
 <br />
 2.4	 FLOW OF EVENTS<br />
 2.4.1	Basic Flow (EHS_02_01)<br />
-•	user shall click at ‘view catalog button’ on Main Menu Screen.<br />
-•	The system shall display all the safety catalog.<br />
-•	user shall click on any catalog in order to views its full details such as  name, price, functions and  picture <br />
-•	The system shall display all details for selected catolog. <br />
-•       User shall click at ‘home button’ in order to go back to home Screen.<br />
-•       The system shall refresh back to home Screen<br />
+• Admin shall click at ‘view items button’ on Main Menu Screen.<br />
+• The system shall display all the safety list.<br />
+• Admin shall click on any item/product in order to view and update its full details.<br />  
+• The system shall display the updated item/product on the list.<br />  
+• Admin shall click at ‘home button’ in order to go back to home Screen.<br />
+• The system shall refresh back to home Screen.<br />
+
  
 2.4.2	Alternative Flow<br />		
 	  No Alternative Flow.
