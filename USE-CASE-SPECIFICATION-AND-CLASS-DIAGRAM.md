@@ -85,31 +85,30 @@ This use case is enable the admin to update the item/products from the list that
 <br />
 <br />
 <br />
-3	USE CASE: VIEW PROMOTIONS(EHS_02)
+3	USE CASE: DELETE PRODUCT/ITEM 
 
-
-(<img src="http://yuml.me/diagram/usecase/[user]-(view promotions)" >)<br />
+(<img src="http://yuml.me/diagram/usecase/[ADMIN]-(DELETE PRODUCT)" >)<br />
 
 
 
 
 3.1	 BRIEF DESCRIPTION<br />
-This use case is enable user to view promotions that consists of all promotions  safety items in the system.<br />
+This use case is enable admin to delete product/item from items list in the system.<br />
 
 3.2	 PRE-CONDITIONS<br />
-	user must visit the system.<br />
+	Admin must register at the system.<br />
 <br />	
 3.3	 CHARACTERISTIC OF ACTIVATION<br />
- Event Driven (on user's demand).<br />
+ Event Driven (on admin's demand).<br />
 <br />
 3.4	 FLOW OF EVENTS<br />
 3.4.1	Basic Flow (EHS_03_01)<br />
-•	user shall click at ‘view promotions button’ on Main Menu Screen.<br />
-•	The system shall display all the promotions items in a templates.<br />
-•	user also can see the promotion items details<br />
-•       User shall click at ‘home button’ in order to go back to home Screen.<br />
-•       The system shall refresh back to home Screen<br />
- 
+• Admin shall click at ‘view product/item button’ on Main Menu Screen.<br />
+• The system shall display all the items in a templates.<br />
+• Admin must click on ‘delete item’ and choose the item to delete.<br />
+• User shall click at ‘home button’ in order to go back to home Screen.<br />
+• The system shall refresh back to home Screen.<br />
+
 3.4.2	Alternative Flow<br />		
 	  No Alternative Flow.
 
