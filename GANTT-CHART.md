@@ -34,5 +34,6 @@ Generally, there are four stages for the whole project. And each stage contains 
 | Progress  | Activity | Week |
 | --------- | -------- | --------- |
 | In Progress | Project Presentation | Week 13 |
+| In Progress | Project Report | Week 14 |
 
  
