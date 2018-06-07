@@ -161,6 +161,8 @@ export class NewItemPage {
 
 }
 
+
+
 ### items.service.ts
 export class ItemsService {
     private items: {title: string}[] = [];
@@ -221,6 +223,8 @@ export class ItemsService {
 
   <!-- The main bundle js is generated during the build process -->
   <script src="build/main.js"></script>
+
+
 
 </body>
 </html>
