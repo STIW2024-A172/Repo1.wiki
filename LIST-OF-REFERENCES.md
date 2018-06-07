@@ -4,3 +4,4 @@
 4) http://safetyware.com/
 5) https://airccj.org/CSCP/vol4/csit42105.pdf
 6) http://acuteservices.com/health-and-safety-awareness-training-why-awareness-is-foundational-to-safety/
+7) https://www.youtube.com/watch?v=1qPkyvB8NpQ
