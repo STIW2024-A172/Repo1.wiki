@@ -1,6 +1,6 @@
 **INTRODUCTION**
 
-Nowadays the technologies and science are growing faster as like the storm. But in the terms of safety we are stays behind or in other words we are improving slowly in safety especially at workplace. Many sad stories of serious workplace injuries or death that tear families apart could have been prevented if the workers were equipped with the right safety knowledge or products. In Malaysia alone, tens of thousands of workers were injured and many were killed every year due to industrial accidents. The figure would be many times higher if we look at the global statistics. 
+Now days, the technologies and science are growing faster as like the storm but in the terms of safety we are stays behind or in other words we are improving slowly in safety especially at workplace. Many sad stories of serious workplace injuries or death that tear families apart could have been prevented if the workers were equipped with the right safety knowledge or products. In Malaysia alone, tens of thousands of workers were injured and many were killed every year due to industrial accidents. The figure would be many times higher if we look at the global statistics. 
 So we are here trying to develop a application named Safety A  with the mission of improving the occupational health and safety level in the workplace. We want to make sure that our products are readily available to the workers whenever they are needed, and be able to withstand the harshest working environment so that workers can depend on Safety A  .
 
 **PROBLEM STATEMENT**
